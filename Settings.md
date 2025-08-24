@@ -8,7 +8,7 @@ The **Show Action Buttons** section lets you control which buttons appear next
 
 ## Show Tool Buttons
 
-Use this section to decide which utilities appear in the tool menu.  Options include Simple Send, Recover Input, Edit Intros, Corrections, Spellchecker, Clear Input, Undo Last Addition and Revert to Original.  If a button is disabled here it will not appear in the UI.
+Use this section to decide which utilities appear next to the Action Buttons.  Options include Simple Send, Recover Input, Edit Intros, Corrections, Spellchecker, Clear Input, Undo Last Addition and Revert to Original.  If a button is enabled here it will not appear in the UI nex tto the ActionButtons for faster access.
 
 ## UI Preferences
 
