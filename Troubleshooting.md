@@ -6,8 +6,8 @@ This section covers common issues and questions about the Guided Generations ex
 
 If some buttons do not appear:
 
-- Make sure you have enabled them in the extension settings under **Buttons Visibility** or **Tool Buttons**【504450684063158†L12-L144】.
-- Verify that you are using SillyTavern version 1.12.9 or later and that the LALib library is installed and enabled【550552128161055†L146-L150】.
+- Make sure you have enabled them in the extension settings under **Buttons Visibility** or **Tool Buttons**.
+- Verify that you are using SillyTavern version 1.12.9 or later and that the LALib library is installed and enabled.
 - Reload SillyTavern or re‑add the extension from the Quick‑Replies menu.
 
 ## Context Menus Not Appearing
@@ -16,7 +16,7 @@ If you click a persistent guide or tool and nothing happens:
 
 - Switch to a different chat and back; sometimes the UI needs to refresh.
 - Remove and re‑install the extension from the Quick‑Replies menu.
-- Check your browser console for errors.  If debug mode is disabled you can enable it temporarily in settings to see more information【550552128161055†L120-L122】.
+- Check your browser console for errors.  If debug mode is disabled you can enable it temporarily in settings to see more information.
 
 ## Guided Continue Buttons Don’t Work
 
