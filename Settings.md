@@ -38,7 +38,7 @@ For each guide or tool you can override the default prompt.  The **Prompt Overr
 
 Each override has optional **Raw** and **Depth** controls:
 
-- **Raw:** Sends the prompt exactly as written without wrapping it in brackets.  Use this for advanced STScript commands or when your prompt already includes the necessary `[ ]` markers.
+- **Raw:** Sends the prompt exactly as written without wrapping it in brackets or /gen.  Use this for advanced STScript commands.
 - **Depth:** Sets how many messages the AI should scan when summarising or reworking content.  A higher depth gives the AI more context.  Depth is used by summarisation guides like Corrections and Situational.
 
 ### Using Template Placeholders
