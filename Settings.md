@@ -28,7 +28,7 @@ The **Send injections as** dropdown controls which role the injected instruction
 
 The extension can run each guide or tool using a specific SillyTavern **profile** and **preset**.  Profiles define the API/backend (e.g. OpenAI, Kobold) and presets define parameters like temperature or model.  In the **Preset Usage** section you can assign a profile and preset for every guide or tool.  Before executing an action the extension switches to the assigned profile and preset; after completion it restores your previous one.  This allows you to use different models for different tasks—for example, a summarisation model for the Situational guide and a creative model for Impersonation.
 
-If you suspect the profile system is not working correctly, use the **Debug Profiles** button in the settings to log diagnostic information to the console.  Click **Refresh Dropdowns** if you recently added new profiles or presets and they do not appear.
+Click **Refresh Dropdowns** if you recently added new profiles or presets and they do not appear.
 
 ## Prompt Overrides
 
