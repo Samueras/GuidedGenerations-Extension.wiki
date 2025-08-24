@@ -45,6 +45,6 @@ Each override has optional **Raw** and **Depth** controls:
 
 In addition to `{{input}}` you can reference variables such as `{{char}}` (the character’s name) or `{{user}}` (your name) in your overrides.  Consult SillyTavern’s documentation for a full list of available placeholders.
 
-## Saving & Resetting
+## Resetting
 
-After editing any settings click **Save** at the top of the panel.  Reload the extension if prompted.  You can reset all settings to their defaults by deleting the extension’s settings object from the browser’s local storage via the Developer Tools console (advanced users only).
+You can reset all settings to their defaults by pressing the **Default** Button next to each Prompt.
