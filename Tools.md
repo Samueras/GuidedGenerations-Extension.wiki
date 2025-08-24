@@ -10,7 +10,7 @@ Use **Corrections** to rewrite the last AI message based on targeted instruction
 
 1. **Type your correction instructions** in the input box (e.g. “Describe her expression more vividly”).
 2. **Click *Corrections*.**  The extension stores your input, injects the last message and your instructions with a custom depth, and triggers a new swipe of the message.
-3. The updated message appears in place of the original.  Your original input is restored in the input box.
+3. The updated message appears as a new swipe.
 
 You can customise the Corrections prompt, designate a profile/preset, and set a summarisation depth in the settings.
 
@@ -50,11 +50,3 @@ These buttons appear only after a **Guided Continue** operation.
 
 - **Undo Last Addition** removes only the portion that was appended to the message during the last Guided Continue.  It leaves the original part of the message intact.
 - **Revert to Original** restores the entire message to how it was before the Guided Continue.
-
-## Fun Prompts
-
-The **Fun** option (accessible from the persistent guides or tools menu depending on configuration) opens a popup with creative prompts.  You can select prompts like “Shocking Plot Twist,” “Group Chat Reaction” or “Nemesis Encounter.”  Selecting a prompt will automatically inject it and execute it using the configured model.  This feature loads the list of prompts from a text file and can be extended by editing `funPrompts.txt` in the extension’s folder.
-
-## Tracker Configuration
-
-The **Tracker** popup (available in the persistent guides menu) lets you configure a tracker that runs before each AI message.  You can enable or disable the tracker, set how many recent messages to read, write an initial format, customise the guide prompt (what the AI should analyse) and the tracker prompt (how to update the tracker).  The tracker is perfect for measuring things like distance travelled or mood changes throughout the story.
