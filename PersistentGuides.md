@@ -4,7 +4,7 @@ Persistent guides are context snippets injected into the chat that persist acros
 
 ## Opening the Persistent Guides Menu
 
-Click the compass/scroll icon next to the send button to open the persistent guides menu.  The menu lists guide types and management actions.  If the icon is hidden you can enable it from the settings panel under **Buttons Visibility**.
+Click the compass/scroll icon next to the send button to open the persistent guides menu.  The menu lists guide types and management actions.
 
 ## Guide Types
 
